@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: #1A1A2A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Helvetica Neue', sans-serif;
+    gap: 24px;
+    padding: 32px 16px;
+  }
+  .label {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  svg#illust {
+    display: block;
+    max-width: 100%;
+    box-shadow: 0 12px 60px rgba(0,0,0,0.7);
+  }
+  .controls {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+  button:hover { opacity: 0.85; }
+  .btn-dl {
+    background: #C8A96E;
+    color: #1A1A2A;
+  }
+  .btn-dl-2x {
+    background: #003087;
+    color: white;
+    border: 1px solid #4A9FD4;
+  }
+  .btn-dl-print {
+    background: #222;
+    color: #C8A96E;
+    border: 1px solid #C8A96E44;
+  }
+  .res-note {
+    font-size: 11px;
+    color: #555;
+    letter-spacing: 0.08em;
+  }
+</style>
+</head>
+<body>
+
+<div class="label">Chapter 2 — 오프너 일러스트</div>
+
+<!-- 원본 SVG: 559 × 794 (A5 기준) -->
+<svg id="illust" xmlns="http://www.w3.org/2000/svg"
+  width="559" height="794" viewBox="0 0 559 794">
+
+  <defs>
+    <linearGradient id="covFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#003087" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#001A50" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#001A50"/>
+      <stop offset="100%" stop-color="#003087"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="559" height="794" fill="url(#topGrad)"/>
+
+  <!-- ── Honeycomb grid ── -->
+  <g opacity="0.13" stroke="white" stroke-width="0.9" fill="none">
+    <!-- Row 0 -->
+    <polygon points="80,60 120,37 160,60 160,107 120,130 80,107"/>
+    <polygon points="160,60 200,37 240,60 240,107 200,130 160,107"/>
+    <polygon points="240,60 280,37 320,60 320,107 280,130 240,107"/>
+    <polygon points="320,60 360,37 400,60 400,107 360,130 320,107"/>
+    <polygon points="400,60 440,37 480,60 480,107 440,130 400,107"/>
+    <polygon points="480,60 520,37 560,60 560,107 520,130 480,107"/>
+    <!-- Row 1 offset -->
+    <polygon points="40,130 80,107 120,130 120,177 80,200 40,177"/>
+    <polygon points="120,130 160,107 200,130 200,177 160,200 120,177"/>
+    <polygon points="200,130 240,107 280,130 280,177 240,200 200,177"/>
+    <polygon points="280,130 320,107 360,130 360,177 320,200 280,177"/>
+    <polygon points="360,130 400,107 440,130 440,177 400,200 360,177"/>
+    <polygon points="440,130 480,107 520,130 520,177 480,200 440,177"/>
+    <!-- Row 2 -->
+    <polygon points="80,200 120,177 160,200 160,247 120,270 80,247"/>
+    <polygon points="160,200 200,177 240,200 240,247 200,270 160,247"/>
+    <polygon points="240,200 280,177 320,200 320,247 280,270 240,247"/>
+    <polygon points="320,200 360,177 400,200 400,247 360,270 320,247"/>
+    <polygon points="400,200 440,177 480,200 480,247 440,270 400,247"/>
+    <!-- Row 2 offset -->
+    <polygon points="40,270 80,247 120,270 120,317 80,340 40,317"/>
+    <polygon points="120,270 160,247 200,270 200,317 160,340 120,317"/>
+    <polygon points="200,270 240,247 280,270 280,317 240,340 200,317"/>
+    <polygon points="280,270 320,247 360,270 360,317 320,340 280,317"/>
+    <polygon points="360,270 400,247 440,270 440,317 400,340 360,317"/>
+    <polygon points="440,270 480,247 520,270 520,317 480,340 440,317"/>
+    <!-- Row 3 -->
+    <polygon points="80,340 120,317 160,340 160,387 120,410 80,387"/>
+    <polygon points="160,340 200,317 240,340 240,387 200,410 160,387"/>
+    <polygon points="240,340 280,317 320,340 320,387 280,410 240,387"/>
+    <polygon points="320,340 360,317 400,340 400,387 360,410 320,387"/>
+    <polygon points="400,340 440,317 480,340 480,387 440,410 400,387"/>
+    <!-- Row 3 offset -->
+    <polygon points="40,410 80,387 120,410 120,457 80,480 40,457"/>
+    <polygon points="120,410 160,387 200,410 200,457 160,480 120,457"/>
+    <polygon points="200,410 240,387 280,410 280,457 240,480 200,457"/>
+    <polygon points="280,410 320,387 360,410 360,457 320,480 280,457"/>
+    <polygon points="360,410 400,387 440,410 440,457 400,480 360,457"/>
+    <polygon points="440,410 480,387 520,410 520,457 480,480 440,457"/>
+    <!-- Row 4 -->
+    <polygon points="80,480 120,457 160,480 160,527 120,550 80,527"/>
+    <polygon points="160,480 200,457 240,480 240,527 200,550 160,527"/>
+    <polygon points="240,480 280,457 320,480 320,527 280,550 240,527"/>
+    <polygon points="320,480 360,457 400,480 400,527 360,550 320,527"/>
+    <polygon points="400,480 440,457 480,480 480,527 440,550 400,527"/>
+  </g>
+
+  <!-- ── Highlighted hexagons ── -->
+  <polygon points="200,270 240,247 280,270 280,317 240,340 200,317" fill="#0066B3" opacity="0.55"/>
+  <polygon points="280,270 320,247 360,270 360,317 320,340 280,317" fill="#0066B3" opacity="0.45"/>
+  <polygon points="240,200 280,177 320,200 320,247 280,270 240,247" fill="#1A5BA0" opacity="0.5"/>
+  <polygon points="160,200 200,177 240,200 240,247 200,270 160,247" fill="#0055A0" opacity="0.32"/>
+  <polygon points="320,200 360,177 400,200 400,247 360,270 320,247" fill="#0055A0" opacity="0.32"/>
+  <polygon points="200,340 240,317 280,340 280,387 240,410 200,387" fill="#004E9A" opacity="0.3"/>
+  <polygon points="280,340 320,317 360,340 360,387 320,410 280,387" fill="#004E9A" opacity="0.28"/>
+  <polygon points="120,270 160,247 200,270 200,317 160,340 120,317" fill="#003C7A" opacity="0.22"/>
+  <polygon points="360,270 400,247 440,270 440,317 400,340 360,317" fill="#003C7A" opacity="0.22"/>
+
+  <!-- ── Gold accent hex ── -->
+  <polygon points="240,130 280,107 320,130 320,177 280,200 240,177"
+    fill="#C8A96E" fill-opacity="0.22"
+    stroke="#C8A96E" stroke-width="1.4" opacity="0.6"/>
+  <!-- inner glow -->
+  <polygon points="252,139 280,123 308,139 308,168 280,184 252,168"
+    fill="#C8A96E" fill-opacity="0.12"
+    stroke="#C8A96E" stroke-width="0.7" opacity="0.4"/>
+  <circle cx="280" cy="154" r="6" fill="#C8A96E" opacity="0.5"/>
+
+  <!-- ── Large watermark "2" ── -->
+  <text x="370" y="570" font-family="Georgia,serif" font-size="240"
+    fill="white" opacity="0.035" font-weight="900">2</text>
+
+  <!-- ── Overlay gradient ── -->
+  <rect width="559" height="794" fill="url(#covFade)"/>
+
+  <!-- ── Text ── -->
+  <text x="48" y="600"
+    font-family="'Helvetica Neue',Arial,sans-serif"
+    font-size="12" font-weight="500"
+    fill="#C8A96E" letter-spacing="6" opacity="0.95">CHAPTER  02</text>
+
+  <!-- Gold rule -->
+  <rect x="48" y="618" width="36" height="2" fill="#C8A96E" opacity="0.85"/>
+
+  <text x="48" y="656"
+    font-family="'Noto Serif KR','Georgia',serif"
+    font-size="13" font-weight="300"
+    fill="rgba(255,255,255,0.45)" letter-spacing="5">우리회사 삼성생명의</text>
+
+  <text x="46" y="712"
+    font-family="'Noto Serif KR','Georgia',serif"
+    font-size="46" font-weight="900"
+    fill="white" letter-spacing="-1">조직문화</text>
+
+  <text x="48" y="748"
+    font-family="'Noto Serif KR','Georgia',serif"
+    font-size="14" font-weight="300"
+    fill="rgba(255,255,255,0.38)" letter-spacing="2">동료애와 가족애가 만들어낸 우리회사</text>
+
+  <!-- Bottom rule -->
+  <rect x="48" y="770" width="463" height="0.8" fill="rgba(255,255,255,0.1)"/>
+  <text x="48" y="784"
+    font-family="'Helvetica Neue',Arial,sans-serif"
+    font-size="10" fill="rgba(255,255,255,0.28)" letter-spacing="3">SAMSUNG LIFE INSURANCE</text>
+  <text x="511" y="784"
+    font-family="'Helvetica Neue',Arial,sans-serif"
+    font-size="10" fill="rgba(255,255,255,0.28)" text-anchor="end">08</text>
+
+</svg>
+
+<div class="controls">
+  <button class="btn-dl" onclick="downloadSVG()">SVG 다운로드</button>
+  <button class="btn-dl-2x" onclick="downloadPNG(2)">PNG 2× (1118×1588)</button>
+  <button class="btn-dl-2x" onclick="downloadPNG(4)">PNG 4× (2236×3176)</button>
+  <button class="btn-dl-print" onclick="downloadPNG(6.7)">PNG 300dpi 인쇄용 (3740×5320)</button>
+</div>
+<div class="res-note">* 300dpi 인쇄용은 A5 실제 인쇄 해상도 기준입니다</div>
+
+<script>
+function downloadSVG() {
+  const svg = document.getElementById('illust');
+  const blob = new Blob([svg.outerHTML], {type:'image/svg+xml'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'ch2_opener_illust.svg';
+  a.click();
+}
+
+function downloadPNG(scale) {
+  const svg = document.getElementById('illust');
+  const w = 559, h = 794;
+  const canvas = document.createElement('canvas');
+  canvas.width  = Math.round(w * scale);
+  canvas.height = Math.round(h * scale);
+  const ctx = canvas.getContext('2d');
+  ctx.scale(scale, scale);
+
+  const svgData = new XMLSerializer().serializeToString(svg);
+  const svgBlob = new Blob([svgData], {type:'image/svg+xml;charset=utf-8'});
+  const url = URL.createObjectURL(svgBlob);
+  const img = new Image();
+  img.onload = () => {
+    ctx.drawImage(img, 0, 0);
+    URL.revokeObjectURL(url);
+    const a = document.createElement('a');
+    const dpi = scale <= 2 ? '96dpi' : scale <= 4 ? '192dpi' : '300dpi';
+    a.download = `ch2_opener_${canvas.width}x${canvas.height}_${dpi}.png`;
+    a.href = canvas.toDataURL('image/png');
+    a.click();
+  };
+  img.src = url;
+}
+</script>
+</body>
+</html>
